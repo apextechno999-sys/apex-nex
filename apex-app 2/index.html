@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Apex Techno Dashboard</title>
+</head>
+<body>
+
+<h2>Add Order</h2>
+
+<input id="name" placeholder="Customer Name"><br>
+<input id="mobile" placeholder="Mobile"><br>
+<input id="orderNo" placeholder="Order No"><br>
+
+<input id="price" type="number" placeholder="Unit Price"><br>
+<input id="qty" type="number" placeholder="Qty"><br>
+<input id="amount" readonly placeholder="Amount"><br>
+<input id="advance" type="number" placeholder="Advance Received"><br>
+
+<input id="delivery" type="date"><br>
+
+<select id="status">
+  <option>In Progress</option>
+  <option>Ready</option>
+  <option>Delivered</option>
+</select><br>
+
+<h3>Upload Image</h3>
+<input type="file" id="photo" accept="image/*">
+<br><br>
+
+<img id="preview" width="150" style="display:none;">
+<br><br>
+
+<button onclick="saveOrder()">Save Order</button>
+
+<hr>
+
+<h2>Dashboard</h2>
+
+<!-- ✅ FIX: LIVE SEARCH (IMPORTANT) -->
+<input id="search" placeholder="Search by Name / Order No / Status" onkeyup="loadDashboard()">
+
+<div id="dashboard"></div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
